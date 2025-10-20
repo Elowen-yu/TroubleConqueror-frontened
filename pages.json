@@ -1,5 +1,11 @@
 {
   "pages": [{
+    "path": "pages/wrongbook/homepage",
+    "style": {
+      "navigationBarTitleText": "错题本首页",
+      "navigationStyle": "custom"
+    }
+  }, {
     "path": "pages/login",
     "style": {
       "navigationBarTitleText": "登录"
@@ -21,42 +27,42 @@
       "navigationBarTitleText": "工作台"
     }
   }, {
-    "path": "pages/mine/index",
+    "path": "pages/wrongbook/mine/index",
     "style": {
       "navigationBarTitleText": "我的"
     }
   }, {
-    "path": "pages/mine/avatar/index",
+    "path": "pages/wrongbook/mine/avatar/index",
     "style": {
       "navigationBarTitleText": "修改头像"
     }
   }, {
-    "path": "pages/mine/info/index",
+    "path": "pages/wrongbook/mine/info/index",
     "style": {
       "navigationBarTitleText": "个人信息"
     }
   }, {
-    "path": "pages/mine/info/edit",
+    "path": "pages/wrongbook/mine/info/edit",
     "style": {
       "navigationBarTitleText": "编辑资料"
     }
   }, {
-    "path": "pages/mine/pwd/index",
+    "path": "pages/wrongbook/mine/pwd/index",
     "style": {
       "navigationBarTitleText": "修改密码"
     }
   }, {
-    "path": "pages/mine/setting/index",
+    "path": "pages/wrongbook/mine/setting/index",
     "style": {
       "navigationBarTitleText": "应用设置"
     }
   }, {
-    "path": "pages/mine/help/index",
+    "path": "pages/wrongbook/help/index",
     "style": {
       "navigationBarTitleText": "常见问题"
     }
   }, {
-    "path": "pages/mine/about/index",
+    "path": "pages/wrongbook/mine/about/index",
     "style": {
       "navigationBarTitleText": "关于我们"
     }
@@ -70,6 +76,16 @@
     "style": {
       "navigationBarTitleText": "浏览文本"
     }
+  }, {
+    "path": "pages/wrongbook/manage/index",
+    "style": {
+      "navigationBarTitleText": "错题本"
+    }
+  }, {
+    "path": "pages/wrongbook/statistic/index",
+    "style": {
+      "navigationBarTitleText": "统计"
+    }
   }],
   "tabBar": {
     "color": "#000000",
@@ -77,17 +93,22 @@
     "borderStyle": "white",
     "backgroundColor": "#ffffff",
     "list": [{
-        "pagePath": "pages/index",
+        "pagePath": "pages/wrongbook/homepage",
         "iconPath": "static/images/tabbar/home.png",
         "selectedIconPath": "static/images/tabbar/home_.png",
         "text": "首页"
       }, {
-        "pagePath": "pages/work/index",
+        "pagePath": "pages/wrongbook/manage/index",
         "iconPath": "static/images/tabbar/work.png",
         "selectedIconPath": "static/images/tabbar/work_.png",
-        "text": "工作台"
+        "text": "错题本"
       }, {
-        "pagePath": "pages/mine/index",
+        "pagePath": "pages/wrongbook/statistic/index",
+        "iconPath": "static/images/tabbar/work.png",
+        "selectedIconPath": "static/images/tabbar/work_.png",
+        "text": "统计"
+      }, {
+        "pagePath": "pages/wrongbook/mine/index",
         "iconPath": "static/images/tabbar/mine.png",
         "selectedIconPath": "static/images/tabbar/mine_.png",
         "text": "我的"
