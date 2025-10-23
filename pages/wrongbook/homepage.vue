@@ -41,7 +41,7 @@
       </uni-section>
       
       <view class="modules-grid">
-        <view class="module-card" @click="handleAddQuestion">
+        <view v-if="$auth.hasPermi('trouble:question:add')" class="module-card" @click="handleAddQuestion">
           <view class="module-icon add-icon">
             <view class="iconfont icon-plus"></view>
           </view>
@@ -141,7 +141,7 @@ export default {
       // TODO: 实现搜索功能
     },
     handleAddQuestion() {
-      this.$modal.showToast('添加错题功能开发中...')
+      uni.navigateTo({ url: '/pages/wrongbook/add' })
     },
     handleCameraOCR() {
       this.$modal.showToast('拍照识别功能开发中...')
