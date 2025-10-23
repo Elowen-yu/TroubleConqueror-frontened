@@ -3,7 +3,7 @@
     <uni-section title="错题本" type="line"></uni-section>
 
     <view class="toolbar">
-      <button class="btn" type="primary" @click="handleAdd">新增错题</button>
+      <button v-if="$auth.hasPermi('trouble:question:add')" class="btn" type="primary" @click="handleAdd">新增错题</button>
       <button class="btn" @click="handleFilter">筛选</button>
     </view>
 
@@ -29,7 +29,7 @@ export default {
     }
   },
   methods: {
-    handleAdd() { this.$modal.showToast('新增错题功能开发中...') },
+    handleAdd() { uni.navigateTo({ url: '/pages/wrongbook/add' }) },
     handleFilter() { this.$modal.showToast('筛选功能开发中...') },
     handleView(item) { console.log(item); this.$modal.showToast('查看详情开发中...') }
   }

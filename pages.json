@@ -27,6 +27,11 @@
       "navigationBarTitleText": "工作台"
     }
   }, {
+    "path": "pages/wrongbook/add",
+    "style": {
+      "navigationBarTitleText": "新增错题"
+    }
+  }, {
     "path": "pages/wrongbook/mine/index",
     "style": {
       "navigationBarTitleText": "我的"
